@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evergreen Hearts — Original Movies for Every Season</title>
+  <meta name="description" content="Evergreen Hearts brings you one heartwarming original movie for every season — Spring, Summer, Fall, and Winter." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">❤</span>
+        Evergreen Hearts
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" data-page="index.html" class="active">Home</a></li>
+        <li><a href="index.html#movies" data-page="index.html">Movies</a></li>
+        <li><a href="index.html#about" data-page="index.html">About the Channel</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Now Streaming All Season Long</span>
+        <h1>Four seasons. Four love stories. <span>One cozy channel.</span></h1>
+        <p>
+          Evergreen Hearts brings you one all-new original movie for every season of the
+          year — warm, wholesome romances set in small towns, blooming orchards, and
+          snow-dusted lodges.
+        </p>
+        <div class="season-strip">
+          <a class="season-pill" href="movies/spring.html"><span class="dot spring"></span>Spring</a>
+          <a class="season-pill" href="movies/summer.html"><span class="dot summer"></span>Summer</a>
+          <a class="season-pill" href="movies/fall.html"><span class="dot fall"></span>Fall</a>
+          <a class="season-pill" href="movies/winter.html"><span class="dot winter"></span>Winter</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Movie grid -->
+    <section class="section" id="movies">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">This Year's Lineup</span>
+          <h2>Pick your season, find your someone</h2>
+          <p>Click any poster to read the full plot, meet the cast, and see the premiere details.</p>
+        </div>
+
+        <div class="movie-grid">
+
+          <!-- Spring -->
+          <article class="movie-card reveal" data-season="spring">
+            <a class="poster-link" href="movies/spring.html" aria-label="View Love Blooms in Cherry Creek details">
+              <img src="images/spring.jpg" alt="Poster for Love Blooms in Cherry Creek, a couple walking beneath cherry blossoms" loading="lazy" />
+              <span class="season-tag">Spring</span>
+              <span class="poster-overlay">
+                <span class="overlay-tagline">"Some things are worth waiting a whole season for."</span>
+              </span>
+              <span class="play-badge"><span>▶</span></span>
+            </a>
+            <div class="movie-info">
+              <h3><a href="movies/spring.html">Love Blooms in Cherry Creek</a></h3>
+              <div class="movie-meta">
+                <span>Romance</span><span class="sep">•</span><span>1h 24m</span><span class="sep">•</span><span>Premieres April 12</span>
+              </div>
+              <p class="synopsis">A city landscape architect returns home to redesign the town garden and finds herself falling for the nursery owner who's tended it for years.</p>
+              <a href="movies/spring.html" class="btn btn-primary">View Details</a>
+            </div>
+          </article>
+
+          <!-- Summer -->
+          <article class="movie-card reveal" data-season="summer">
+            <a class="poster-link" href="movies/summer.html" aria-label="View Sparks at Lighthouse Bay details">
+              <img src="images/summer.jpg" alt="Poster for Sparks at Lighthouse Bay, a couple on a pier at sunset near a lighthouse" loading="lazy" />
+              <span class="season-tag">Summer</span>
+              <span class="poster-overlay">
+                <span class="overlay-tagline">"The tide always brings you home."</span>
+              </span>
+              <span class="play-badge"><span>▶</span></span>
+            </a>
+            <div class="movie-info">
+              <h3><a href="movies/summer.html">Sparks at Lighthouse Bay</a></h3>
+              <div class="movie-meta">
+                <span>Romance</span><span class="sep">•</span><span>1h 28m</span><span class="sep">•</span><span>Premieres July 6</span>
+              </div>
+              <p class="synopsis">A travel photographer's summer assignment reunites her with the college sweetheart who never left their coastal hometown.</p>
+              <a href="movies/summer.html" class="btn btn-primary">View Details</a>
+            </div>
+          </article>
+
+          <!-- Fall -->
+          <article class="movie-card reveal" data-season="fall">
+            <a class="poster-link" href="movies/fall.html" aria-label="View Pumpkin Spice and Second Chances details">
+              <img src="images/fall.jpg" alt="Poster for Pumpkin Spice and Second Chances, a couple walking through an orchard in autumn" loading="lazy" />
+              <span class="season-tag">Fall</span>
+              <span class="poster-overlay">
+                <span class="overlay-tagline">"Fall in love, one leaf at a time."</span>
+              </span>
+              <span class="play-badge"><span>▶</span></span>
+            </a>
+            <div class="movie-info">
+              <h3><a href="movies/fall.html">Pumpkin Spice &amp; Second Chances</a></h3>
+              <div class="movie-meta">
+                <span>Romance</span><span class="sep">•</span><span>1h 26m</span><span class="sep">•</span><span>Premieres October 19</span>
+              </div>
+              <p class="synopsis">An event planner returns to save her family's orchard and teams up with the farm manager to save the town's Harvest Festival — and maybe her heart.</p>
+              <a href="movies/fall.html" class="btn btn-primary">View Details</a>
+            </div>
+          </article>
+
+          <!-- Winter -->
+          <article class="movie-card reveal" data-season="winter">
+            <a class="poster-link" href="movies/winter.html" aria-label="View Mistletoe at Maple Lodge details">
+              <img src="images/winter.jpg" alt="Poster for Mistletoe at Maple Lodge, a couple in front of a snowy holiday lodge" loading="lazy" />
+              <span class="season-tag">Winter</span>
+              <span class="poster-overlay">
+                <span class="overlay-tagline">"Home for the holidays was never part of the plan."</span>
+              </span>
+              <span class="play-badge"><span>▶</span></span>
+            </a>
+            <div class="movie-info">
+              <h3><a href="movies/winter.html">Mistletoe at Maple Lodge</a></h3>
+              <div class="movie-meta">
+                <span>Holiday</span><span class="sep">•</span><span>1h 30m</span><span class="sep">•</span><span>Premieres December 1</span>
+              </div>
+              <p class="synopsis">Stranded by a snowstorm at a family-run lodge, a driven marketing exec discovers the best gifts are the ones she never saw coming.</p>
+              <a href="movies/winter.html" class="btn btn-primary">View Details</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- About strip -->
+    <section class="about-strip" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <div class="icon">🌷</div>
+          <h4>One Movie, Every Season</h4>
+          <p>Four original films a year, each one made to match the mood of the season it premieres in.</p>
+        </div>
+        <div class="reveal">
+          <div class="icon">🎬</div>
+          <h4>Wholesome, Feel-Good Stories</h4>
+          <p>Small towns, second chances, and happily-ever-afters — always safe to watch with the whole family.</p>
+        </div>
+        <div class="reveal">
+          <div class="icon">☕</div>
+          <h4>Best Enjoyed Cozy</h4>
+          <p>Grab a blanket and your favorite warm drink. Every Evergreen Hearts movie is made for curling up.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">❤</span>
+        Evergreen Hearts
+      </a>
+      <div class="footer-links">
+        <a href="movies/spring.html">Spring</a>
+        <a href="movies/summer.html">Summer</a>
+        <a href="movies/fall.html">Fall</a>
+        <a href="movies/winter.html">Winter</a>
+      </div>
+      <p class="footer-fine">
+        This is a fictional demo website. Evergreen Hearts, its movies, casts, and characters
+        are entirely made up for demonstration purposes and are not affiliated with any real
+        network, studio, or person.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
